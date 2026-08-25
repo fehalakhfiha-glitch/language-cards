@@ -5,19 +5,19 @@
     {
       "speaker": "A",
       "gender": "male",
-      "en": "Hi! What's your name?",
+      "en": "Hi! What’s your name?",
       "ar": "مرحبا! ما اسمك؟"
     },
     {
       "speaker": "B",
       "gender": "female",
-      "en": "My name is Sara. What's yours ?",
+      "en": "My name is Sara. What’s yours ?",
       "ar": "اسمي سارة، ما اسمك؟"
     },
     {
       "speaker": "A",
       "gender": "male",
-      "en": "I'm Ali. Nice to meet you.",
+      "en": "I’m Ali. Nice to meet you.",
       "ar": "أنا علي، سعيد بلقائك"
     },
     {
