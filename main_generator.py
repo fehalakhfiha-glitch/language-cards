@@ -11,7 +11,7 @@ from PIL import Image
 # ==========================================
 # 1. الإعدادات والعميل الرسمي
 # ==========================================
-client = genai.Client(api_key="AQ.Ab8RN6IPT3y03BPg-U2zn20oJOfTFS3hzYQe6Ubf5byPef5VDg")
+client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY"))
 MODEL_NAME = "gemini-3.6-flash"
 
 # رابط GitHub Pages الخاص بك للمشروع
